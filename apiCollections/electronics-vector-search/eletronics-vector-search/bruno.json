@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "eletronics-vector-search",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
